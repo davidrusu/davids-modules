@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "name": "CHANGE-ME-modules",
-  "displayName": "CHANGE ME — My Logos Modules",
-  "description": "A short human description of this module catalog.",
-  "homepage": "https://example.com/modules",
-  "indexUrl": "https://github.com/CHANGE-ME-OWNER/CHANGE-ME-REPO/releases/download/index/index.json",
+  "name": "davids-modules",
+  "displayName": "David's Modules",
+  "description": "David Rusu's Logos modules: HashWeb collaborative knowledge base.",
+  "homepage": "https://github.com/davidrusu/davids-modules",
+  "indexUrl": "https://github.com/davidrusu/davids-modules/releases/download/index/index.json",
   "trustedSigners": []
 }
