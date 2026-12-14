@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "name": "davids-modules",
   "displayName": "David's Modules",
-  "description": "David Rusu's Logos modules: HashWeb collaborative knowledge base.",
+  "description": "David Rusu's Logos modules: Nool, notes you write together, peer to peer and offline-first.",
   "homepage": "https://github.com/davidrusu/davids-modules",
   "indexUrl": "https://github.com/davidrusu/davids-modules/releases/download/index/index.json",
   "trustedSigners": []

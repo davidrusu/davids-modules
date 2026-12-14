@@ -16,9 +16,7 @@
 ; After cloning a fork, materialise the submodule working trees with:
 ;
 ;   git submodule update --init --recursive
-[submodule "submodules/hashweb-module"]
-	path = submodules/hashweb-module
-	url = https://github.com/davidrusu/hashweb-module
-[submodule "submodules/hashweb-ui"]
-	path = submodules/hashweb-ui
-	url = https://github.com/davidrusu/hashweb-ui
+[submodule "submodules/nool"]
+	path = submodules/nool
+	url = https://github.com/davidrusu/nool
+	module-path = submodules/nool/bc04

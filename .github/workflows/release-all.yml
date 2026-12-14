@@ -38,8 +38,13 @@ jobs:
         run: |
           set -euo pipefail
           # Every `path = submodules/<repo>` entry in .gitmodules.
+          # A submodule may build from a subdirectory: its optional
+          # `module-path` key in .gitmodules overrides `path`.
           paths="$(git config --file .gitmodules --get-regexp 'submodule\..*\.path$' 2>/dev/null \
-                   | awk '{print $2}' | sort -u || true)"
+                   | while read -r key p; do
+                       name="${key#submodule.}"; name="${name%.path}"
+                       git config --file .gitmodules --get "submodule.${name}.module-path" || echo "$p"
+                     done | sort -u || true)"
           if [ -z "${paths}" ]; then
             echo 'matrix={"module_path":[]}' >> "$GITHUB_OUTPUT"
             echo 'count=0' >> "$GITHUB_OUTPUT"
